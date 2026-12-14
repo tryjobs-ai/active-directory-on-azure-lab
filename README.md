@@ -1,4 +1,4 @@
-# azure-ad-lab
+# Active Directory on Azure Lab
 
 An on-demand Active Directory lab in Azure for testing directory administration and Group Policy. It runs on Spot VMs and can be deallocated between sessions.
 
