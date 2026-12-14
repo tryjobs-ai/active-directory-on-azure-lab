@@ -11,6 +11,8 @@ The default deployment uses one DC to keep Spot vCPU usage low.
 
 There's no Bastion, no LDAPS and no AD CS. The lab has the Recycle Bin and Directory Service Changes auditing turned on, and every VM shuts down automatically at 19:00 Arizona time.
 
+Looking to move beyond help desk? Get early access to Jobs AI at [tryjobs.work](https://tryjobs.work).
+
 ## First time
 
 ```sh
